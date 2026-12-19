@@ -19,7 +19,6 @@
   biorxiv: 2026.11.16.766804
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.11.16.766804v1'
   pdf: '/static/pdf/2026/2026_TOM70-MAF1_biorxiv.pdf'
-  pmid: XXXX
   emdbs:
   links:
     - name: "Pernas lab"
@@ -30,7 +29,6 @@
   biorxiv: 2026.06.23.733767
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.06.23.733767v1'
   pdf: '/static/pdf/2026/2026_Dua_mtDNAclem_biorxiv.pdf'
-  pmid: XXXX
   emdbs:
   links:
     - name: "Surface Morphometrics on Github"
@@ -40,7 +38,6 @@
   image: '/static/img/publications/2025/2025_PHB_medina.png'
   biorxiv: 2025.11.14.688579
   pdf: '/static/pdf/2025/2025_PHB_medina.pdf'
-  pmid: XXXX
   emdbs:
   links:
     - name: "Surface Morphometrics on Github"
@@ -132,7 +129,6 @@
   biorxiv: 2026.08.27.747605
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.08.27.747605v1'
   pdf: '/static/pdf/2026/2026_SquareBeamsMontage_biorxiv.pdf'
-  pmid: XXXX
   emdbs:
   links:
     - name: "Alex de Marco Lab at SEMC"
@@ -349,8 +345,6 @@
 - citation: 'Enos SE†, Cook BD†, **Rahmani H**, Narehood SM, Li Y, Kuschnerus IC, Redford HT, Dukakis P, Ji D, Bachochin MJ, Tezcan FA, **Grotjahn DA**, Herzik MA Jr. A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM. *Nature Communications* 2026.'
   date: 260318
   image: '/static/img/publications/2026/2026_Herzik_biorxiv.png'
-  pmid: XXXXXX 
-  pmcid: XXXXX
   biorxiv: 2026.03.17.712260
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.03.17.712260v1'
   pdf: '/static/pdf/2026/2026_Surfact_NatComm.pdf'
@@ -363,8 +357,6 @@
 - citation: '**Schäfer J**, O’Neill RT, Gao Z, **Grotjahn DA**, Powers ET, Kelly JW, Lander GC. Tailocins are recurrent contaminants in ex vivo amyloid extraction. *Journal of Structural BiologyX* 2026'
   date: 260617
   image: '/static/img/publications/2026/2026_Tailocin_amyloid_JSBx.png'
-  pmid: XXXXXX
-  pmcid: XXXXX
   biorxiv: 2026.06.17.733002
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.06.17.733002v2.abstract'
   pdf: '/static/pdf/2026/2026_Tailocin_amyloid_JSBx.pdf'
@@ -373,8 +365,6 @@
 - citation: 'Rafiq M, **Schäfer  J, Rahmani H**, You S, Bollong M, **Grotjahn DA**, Wiseman RL, Lander GC. DM: a simple solution to suppress air-water interface interactions in cryo-EM. *bioRxiv* 2026'
   date: 260402
   image: '/static/img/publications/2026/2026_Lander_DM_biorxiv.png'
-  pmid: XXXXXX
-  pmcid: XXXXX
   biorxiv: 2026.04.02.716008
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.04.02.716008v1'
   pdf: '/static/pdf/2026/2026_Landerlab_AWI_biorxiv.pdf'
@@ -427,7 +417,6 @@
   image: '/static/img/publications/2024/Liang_drugchat_preprint_2024.png'
   biorxiv: 2024.09.29.615524
   pdf: '/static/pdf/2024/Liang_drugchat_preprint_2024.pdf'
-  pmid: XXXXX
   emdbs:
   links:
     - name: "Pengtao Xie Lab"
@@ -437,7 +426,6 @@
   image: '/static/img/publications/2024/Huo_ProteinChat_2024.png'
   biorxiv: 2024.08.19.608729
   pdf: '/static/pdf/2026/2026_Guo_ProteinChat_NSMB.pdf'
-  pmid: XXXXX
   emdbs:
   links:
     - name: "Nature Structural & Molecular Biology"
