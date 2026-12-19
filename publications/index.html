@@ -57,9 +57,8 @@ group: publications
       </div>
       {% endif %}
 
-      {% assign has_links = publication.pmid or publication.pmcid or publication.biorxiv or publication.chemrxiv or publication.arxiv or publication.pdf or publication.data or publication.pdbs or publication.emdbs or publication.paired_maps_and_models or publication.zenodo or publication.links %}
-
-      {% if has_links %}
+      {%- comment -%} Liquid's assign can't evaluate "or", so the check lives in the if tag itself {%- endcomment -%}
+      {% if publication.pmid or publication.pmcid or publication.biorxiv or publication.chemrxiv or publication.arxiv or publication.pdf or publication.data or publication.pdbs or publication.emdbs or publication.paired_maps_and_models or publication.zenodo or publication.links %}
       <ul class="col-sm-6">
         <strong>Access the paper</strong>
 

@@ -46,7 +46,7 @@
     - name: "Surface Morphometrics on Github"
       url: 'https://github.com/GrotjahnLab/surface_morphometrics/'
 
-- citation: 'Bora P†, Zaman M†, **Oviedo S**, Kutseikin S, Madrazo N, Mathur P, Pannikkat M, Krasny S, Aldakhlallah R, Chu A, Johnson KA, **Grotjahn DA**, Shutt TE§, Wiseman RL§. Drug Repurposing Screen Identifies an HRI Activating Compound that Promotes Adaptive Mitochondrial Remodeling in MFN2-deficient Cells, *PNAS* 2025.'
+- citation: 'Bora P†, Zaman M†, **Oviedo S**, Kutseikin S, Madrazo N, Mathur P, Pannikkat M, Krasny S, Aldakhlallah R, Chu A, Johnson KA, **Grotjahn DA**, Shutt TE, Wiseman RL. Drug Repurposing Screen Identifies an HRI Activating Compound that Promotes Adaptive Mitochondrial Remodeling in MFN2-deficient Cells, *PNAS* 2025.'
   image: '/static/img/publications/2025/2025BorabioRXIV.png'
   biorxiv: 2025.04.30.651574
   pdf: '/static/pdf/2025/2025_Bora_ISRactivators_PNAS.pdf'
@@ -255,7 +255,7 @@
     - name: "Lander Lab"
       url: 'http://www.lander-lab.com/'
 
-- citation: '**Grotjahn DA**, Chowdhury S, Xu Y, McKenney RJ, Schroer TA, Lander GC. Cryo-electron tomography reveals that dynactin recruits a team of dyneins for processive motility. *Nature Structural and Molecular Biology* 2018.'
+- citation: '**Grotjahn DA†**, Chowdhury S†, Xu Y, McKenney RJ, Schroer TA, Lander GC. Cryo-electron tomography reveals that dynactin recruits a team of dyneins for processive motility. *Nature Structural and Molecular Biology* 2018.'
   date: 201803
   image: '/static/img/publications/2018/Grotjahn_2018_trimmed.gif'
   pmid: 29416113
@@ -340,13 +340,13 @@
 
 - section: "CryoEM Methods"
 
-- citation: 'Tunc A, Byeon CH, **Schäfer J**, Hansen KH, **Grotjahn DA**, Andreasen M, Hoq MR, Conway JF, Akbey Ü§. Structural and Mechanistic Basis of FapB Accessory Functional Amyloid Assembly in Pseudomonas. *bioRxiv* 2026.'
+- citation: 'Tunc A, Byeon CH, **Schäfer J**, Hansen KH, **Grotjahn DA**, Andreasen M, Hoq MR, Conway JF, Akbey Ü. Structural and Mechanistic Basis of FapB Accessory Functional Amyloid Assembly in Pseudomonas. *bioRxiv* 2026.'
   image: '/static/img/publications/2026/2026_Tunc_FapB_biorxiv.png'
   biorxiv: 2026.10.01.755530
   biorxiv_url: 'https://www.biorxiv.org/content/10.64898/2026.10.01.755530v1'
   pdf: '/static/pdf/2026/2026_Tunc_FapB_biorxiv.pdf'
 
-- citation: 'Enos SE†, Cook BD†, **Rahmani H**, Narehood SM, Li Y, Kuschnerus IC, Redford HT, Dukakis P, Ji D, Bachochin MJ, Tezcan FA, **Grotjahn DA**, Herzik MA Jr§. A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM. *Nature Communications* 2026.'
+- citation: 'Enos SE†, Cook BD†, **Rahmani H**, Narehood SM, Li Y, Kuschnerus IC, Redford HT, Dukakis P, Ji D, Bachochin MJ, Tezcan FA, **Grotjahn DA**, Herzik MA Jr. A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM. *Nature Communications* 2026.'
   date: 260318
   image: '/static/img/publications/2026/2026_Herzik_biorxiv.png'
   pmid: XXXXXX 
@@ -404,7 +404,7 @@
 
 - section: "Collaborative Software Development"
 
-- citation: 'Bai D†, Mo S†, Zhang R†, Luo Y, Gao J, Yang JP, Wu Q, **Rahmani H**, Amariuta T, **Grotjahn DA**, Zhong S, Lewis N, Wang W, Ideker T, Xie P§, Xing E§. scLong: a billion-parameter foundation model for capturing long-range gene context in single-cell transcriptomics. *Nature Communications* 2026.'
+- citation: 'Bai D†, Mo S†, Zhang R†, Luo Y, Gao J, Yang JP, Wu Q, **Rahmani H**, Amariuta T, **Grotjahn DA**, Zhong S, Lewis N, Wang W, Ideker T, Xie P, Xing E. scLong: a billion-parameter foundation model for capturing long-range gene context in single-cell transcriptomics. *Nature Communications* 2026.'
   image: '/static/img/publications/2026/2026_Bai_scLong_natcomm.png'
   pdf: '/static/pdf/2026/2026_scLong_natcomm.pdf'
   links:
@@ -433,7 +433,7 @@
     - name: "Pengtao Xie Lab"
       url: 'https://pengtaoxie.github.io/'
 
-- citation: 'Guo H, Huo M, Cheng X, Singh D, **Rahmani H**, Zhang R, Liang Y, Zhang L, Li S, **Gerlof P**, Ideker T, **Grotjahn DA**, Villa E, Song L, Xie P§. Multimodal large language model enables protein function prediction. *Nature Structural & Molecular Biology* 2026.'
+- citation: 'Guo H, Huo M, Cheng X, Singh D, **Rahmani H**, Zhang R, Liang Y, Zhang L, Li S, **Gerlof P**, Ideker T, **Grotjahn DA**, Villa E, Song L, Xie P. Multimodal large language model enables protein function prediction. *Nature Structural & Molecular Biology* 2026.'
   image: '/static/img/publications/2024/Huo_ProteinChat_2024.png'
   biorxiv: 2024.08.19.608729
   pdf: '/static/pdf/2026/2026_Guo_ProteinChat_NSMB.pdf'
